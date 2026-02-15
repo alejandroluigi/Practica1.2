@@ -1,0 +1,134 @@
+//Hecho por Lopez Meza Alejandro
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Sitio Web</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        header {
+            background: url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df') center/cover no-repeat;
+            height: 300px;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        header h1 {
+            background-color: rgba(0,0,0,0.5);
+            padding: 15px 30px;
+            border-radius: 10px;
+        }
+
+        footer {
+            background-color: #212529;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>Bienvenido a Mi Sitio Web</h1>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container my-5">
+
+        <!-- Sección de Tarjetas -->
+        <section class="mb-5">
+            <div class="row g-4">
+                
+                <article class="col-md-6">
+                    <div class="card shadow-sm">
+                        <img id="imagen1" src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" class="card-img-top" alt="Imagen 1">
+                        <div class="card-body">
+                            <h5 class="card-title">Título de la Tarjeta 1</h5>
+                            <p class="card-text">
+                                Este es un texto descriptivo para la tarjeta 1. Puedes agregar cualquier contenido que desees aquí.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="col-md-6">
+                    <div class="card shadow-sm">
+                        <img id="imagen2" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb" class="card-img-top" alt="Imagen 2">
+                        <div class="card-body">
+                            <h5 class="card-title">Título de la Tarjeta 2</h5>
+                            <p class="card-text">
+                                Este es un texto descriptivo para la tarjeta 2. Puedes agregar cualquier contenido que desees aquí.
+                            </p>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Sección de Tabla -->
+        <section class="mb-4">
+            <div class="table-responsive">
+                <table class="table table-bordered text-center">
+                    <thead class="table-success">
+                        <tr>
+                            <th>Columna 1</th>
+                            <th>Columna 2</th>
+                            <th>Columna 3</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Valor 1</td>
+                            <td>Valor 2</td>
+                            <td>Valor 3</td>
+                        </tr>
+                        <tr>
+                            <td>Valor 4</td>
+                            <td>Valor 5</td>
+                            <td>Valor 6</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Botón debajo de la tabla -->
+            <div class="text-center mt-3">
+                <button id="BotonCambiar" class="btn btn-success px-4">Enviar</button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        © 2024 Mi Sitio Web. Todos los derechos reservados.
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+
+        const boton = document.getElementById("BotonCambiar");
+        const imagen1 = document.getElementById("imagen1");
+        const imagen2 = document.getElementById("imagen2");
+
+        boton.addEventListener("click", function(){
+            //Hace cambiar las 2 imagenes por otras aleatorias
+            imagen1.src = "https://picsum.photos/600/400?random=" + Math.random();
+            imagen2.src = "https://picsum.photos/600/400?random=" + Math.random();
+        });
+        </script> 
+
+</body>
+</html>
